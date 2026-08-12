@@ -1,0 +1,8 @@
+{
+  "name": "tns-workforce",
+  "private": true,
+  "scripts": {
+    "backend": "npm --prefix mbackend run dev",
+    "frontend": "npm --prefix mfrontend run dev"
+  }
+}
